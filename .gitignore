@@ -4,3 +4,14 @@ out
 .env*.local
 .DS_Store
 *.tsbuildinfo
+.env
+dist/
+build/
+.vercel
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
