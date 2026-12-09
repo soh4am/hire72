@@ -3,7 +3,7 @@ import Link from "next/link";
 import { motion, type Variants } from "framer-motion";
 import { Timer, UserCheck, Wallet } from "lucide-react";
 import { Button } from "../ui/Button";
-import { bookingUrl } from "@/lib/site";
+import { bookingLink } from "@/lib/site";
 
 const draw = { hidden: { pathLength: 0 }, show: { pathLength: 1 } } as unknown as Variants;
 
@@ -79,7 +79,7 @@ export function FinalCta() {
             >
               <span className="relative inline-flex">
                 <span aria-hidden className="absolute inset-0 animate-ping rounded-full bg-brand-500/30 [animation-duration:2.4s]" />
-                <Button href={bookingUrl} size="lg" className="relative shadow-lift">
+                <Button {...bookingLink} size="lg" className="relative shadow-lift">
                   Book a Demo Call
                 </Button>
               </span>

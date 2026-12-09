@@ -6,7 +6,7 @@ import { Reveal } from "../ui/Reveal";
 import { Button } from "../ui/Button";
 import { ImpactShowcase } from "../home/ImpactShowcase";
 import { caseStudies, marketLabel } from "@/lib/content";
-import { bookingUrl } from "@/lib/site";
+import { bookingLink } from "@/lib/site";
 
 const TRACK = 30;
 
@@ -118,7 +118,7 @@ export function CaseStudies() {
           <p className="max-w-xl font-display text-lg font-extrabold tracking-tight text-navy sm:text-xl">
             From AI and engineering to sales, M&amp;A and investment leadership, across the US, UK, Middle East and India.
           </p>
-          <Button href={bookingUrl} size="lg">Build Your Team With Us</Button>
+          <Button {...bookingLink} size="lg">Build Your Team With Us</Button>
         </div>
       </div>
     </section>

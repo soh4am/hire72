@@ -9,7 +9,7 @@ import { CapabilityCards } from "../viz/CapabilityCards";
 import { SavingsCalculator } from "../viz/SavingsCalculator";
 import { MarketRoutes } from "../viz/MarketRoutes";
 import { supportModels, salaryIllustration, salarySource, caseStudies, marketLabel } from "@/lib/content";
-import { bookingUrl } from "@/lib/site";
+import { bookingLink } from "@/lib/site";
 
 const formatIcons = [Users, Star, Repeat];
 
@@ -69,7 +69,7 @@ export function Capabilities() {
                 </motion.div>
               );
             })}
-            <Link href={bookingUrl} className="focus-ring group inline-flex items-center justify-center gap-1.5 rounded px-2 py-1 font-display text-[12px] font-bold uppercase tracking-[0.08em] text-brand-700">
+            <Link {...bookingLink} className="focus-ring group inline-flex items-center justify-center gap-1.5 rounded px-2 py-1 font-display text-[12px] font-bold uppercase tracking-[0.08em] text-brand-700">
               Discuss a role
               <ArrowUpRight className="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden />
             </Link>

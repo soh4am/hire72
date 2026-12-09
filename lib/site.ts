@@ -23,7 +23,11 @@ export const site = {
   social: [] as { label: string; href: string }[],
 };
 
-export const bookingUrl = "/book-a-demo";
+export const bookingLink = {
+  href: "https://cal.com/team-hire72-cllh9a/hire72-intro-call",
+  target: "_blank",
+  rel: "noopener noreferrer",
+};
 
 export type NavItem = {
   label: string;

@@ -4,7 +4,7 @@ import { Cpu, Code2, Layers, Briefcase, Landmark } from "lucide-react";
 import { Button } from "../ui/Button";
 import { WorldMap } from "../WorldMap";
 import { RollingWord } from "../fx/RollingWord";
-import { bookingUrl } from "@/lib/site";
+import { bookingLink } from "@/lib/site";
 
 const routes = [
   { from: "sf", label: "US", align: "left" as const },
@@ -96,7 +96,7 @@ export function Hero() {
               AI-powered discovery and expert-led evaluation.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Button href={bookingUrl} size="lg">Book a Demo Call</Button>
+              <Button {...bookingLink} size="lg">Book a Demo Call</Button>
               <Button href="/case-studies" variant="secondary" size="lg" icon="none">Discover Our Impact</Button>
             </div>
           </div>

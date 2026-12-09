@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/Button";
+import { bookingLink } from "@/lib/site";
 
 export default function NotFound() {
   return (
@@ -8,7 +9,7 @@ export default function NotFound() {
       <p className="lede mt-4">The page you&apos;re looking for doesn&apos;t exist or has moved.</p>
       <div className="mt-8 flex flex-wrap gap-3">
         <Button href="/">Back to home</Button>
-        <Button href="/book-a-demo" variant="secondary">Book a Demo Call</Button>
+        <Button {...bookingLink} variant="secondary">Book a Demo Call</Button>
       </div>
     </section>
   );

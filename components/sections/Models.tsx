@@ -4,7 +4,7 @@ import Link from "next/link";
 import { motion, useInView, useReducedMotion, AnimatePresence } from "framer-motion";
 import { ArrowRight, User, Check } from "lucide-react";
 import { hiringModels } from "@/lib/content";
-import { bookingUrl } from "@/lib/site";
+import { bookingLink } from "@/lib/site";
 
 const [contingency, subscription] = hiringModels;
 
@@ -200,7 +200,7 @@ export function Models() {
             <Chips items={["Fee scales with seniority", "Replacement guarantee", "Leadership on custom terms"]} />
             <div className="mt-4 flex items-center justify-between border-t border-line pt-4 sm:mt-6 sm:pt-5">
               <p className="hidden text-[13px] text-ink-mute sm:block">{contingency.bestFor}</p>
-              <Link href={bookingUrl} className="focus-ring inline-flex shrink-0 items-center gap-1.5 rounded font-display text-[13px] font-bold uppercase tracking-[0.1em] text-brand-700">
+              <Link {...bookingLink} className="focus-ring inline-flex shrink-0 items-center gap-1.5 rounded font-display text-[13px] font-bold uppercase tracking-[0.1em] text-brand-700">
                 Discuss <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" aria-hidden />
               </Link>
             </div>
@@ -229,7 +229,7 @@ export function Models() {
             <Chips items={["Predictable monthly cost", "Each joining counts as one hire", "Enterprise for 20+"]} dark />
             <div className="relative mt-4 flex items-center justify-between border-t border-white/10 pt-4 sm:mt-6 sm:pt-5">
               <p className="hidden text-[13px] text-white/60 sm:block">{subscription.bestFor}</p>
-              <Link href={bookingUrl} className="focus-ring inline-flex shrink-0 items-center gap-1.5 rounded font-display text-[13px] font-bold uppercase tracking-[0.1em] text-white">
+              <Link {...bookingLink} className="focus-ring inline-flex shrink-0 items-center gap-1.5 rounded font-display text-[13px] font-bold uppercase tracking-[0.1em] text-white">
                 Discuss <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" aria-hidden />
               </Link>
             </div>

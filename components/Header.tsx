@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ChevronDown, Menu, X, ArrowUpRight } from "lucide-react";
 import { Logo } from "./ui/Logo";
-import { nav, bookingUrl, type NavItem } from "@/lib/site";
+import { nav, bookingLink, type NavItem } from "@/lib/site";
 
 /**
  * Ribbon navigation: a solid deep-blue band with uppercase, widely tracked
@@ -107,7 +107,7 @@ export function Header() {
 
         <div className="flex items-center gap-1.5 sm:gap-2">
           <Link
-            href={bookingUrl}
+            {...bookingLink}
             className="focus-ring inline-flex h-10 items-center whitespace-nowrap rounded-full bg-white px-3.5 font-display text-[10.5px] font-bold uppercase tracking-[0.08em] text-brand-900 transition hover:bg-brand-100 sm:h-11 sm:px-5 sm:text-[12px] sm:tracking-[0.12em]"
           >
             Book a Demo Call
@@ -305,7 +305,7 @@ function MobileMenu({ isActive, onNavigate }: { isActive: (h: string) => boolean
         })}
         <li className="pt-8">
           <Link
-            href={bookingUrl}
+            {...bookingLink}
             onClick={onNavigate}
             className="focus-ring flex h-14 w-full items-center justify-center rounded-full bg-white font-display text-[13px] font-bold uppercase tracking-[0.12em] text-brand-900"
           >

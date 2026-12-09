@@ -2,7 +2,7 @@ import { CalendarClock, Mail, Clock } from "lucide-react";
 import Link from "next/link";
 import { Reveal } from "../ui/Reveal";
 import { EnquiryForm } from "../EnquiryForm";
-import { bookingUrl, site } from "@/lib/site";
+import { bookingLink, site } from "@/lib/site";
 
 export function Contact() {
   return (
@@ -21,7 +21,7 @@ export function Contact() {
               <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white text-brand-700 ring-1 ring-line"><CalendarClock className="h-5 w-5" aria-hidden /></span>
               <div>
                 <p className="font-display font-bold text-navy">Prefer to talk it through?</p>
-                <Link href={bookingUrl} className="focus-ring rounded text-[15px] font-semibold text-brand-700 hover:text-brand-900">Choose a time for a demo call →</Link>
+                <Link {...bookingLink} className="focus-ring rounded text-[15px] font-semibold text-brand-700 hover:text-brand-900">Choose a time for a demo call →</Link>
               </div>
             </li>
             <li className="flex gap-4">

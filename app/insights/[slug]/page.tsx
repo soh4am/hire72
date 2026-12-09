@@ -6,6 +6,7 @@ import { insights, getInsight } from "@/lib/insights";
 import { InsightArt } from "@/components/InsightArt";
 import { InsightCard } from "@/components/InsightCard";
 import { Button } from "@/components/ui/Button";
+import { bookingLink } from "@/lib/site";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -55,7 +56,7 @@ export default async function InsightPage({ params }: Params) {
         <div className="mt-16 rounded-2xl bg-brand-700 p-8 text-white sm:p-10">
           <p className="font-display text-2xl font-extrabold tracking-tight">Ready to build your team in India?</p>
           <p className="mt-2 text-white/80">Curated shortlists in 72 hours for eligible mandates.</p>
-          <Button href="/book-a-demo" variant="white" className="mt-6">Book a Demo Call</Button>
+          <Button {...bookingLink} variant="white" className="mt-6">Book a Demo Call</Button>
         </div>
       </div>
       <aside className="border-t border-line bg-mist py-16" aria-label="More insights">

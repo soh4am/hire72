@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./ui/Logo";
-import { footerNav, site, bookingUrl } from "@/lib/site";
+import { footerNav, site, bookingLink } from "@/lib/site";
 
 const TBC = "To be confirmed";
 
@@ -27,7 +27,7 @@ export function Footer() {
               </li>
             ))}
             <li>
-              <Link href={bookingUrl} className="focus-ring rounded text-[15px] font-semibold text-brand-700 hover:text-brand-900">
+              <Link {...bookingLink} className="focus-ring rounded text-[15px] font-semibold text-brand-700 hover:text-brand-900">
                 Book a Demo Call
               </Link>
             </li>

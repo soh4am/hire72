@@ -4,6 +4,7 @@ import { InsightsBrowser } from "@/components/insights/InsightsBrowser";
 import { Reveal } from "@/components/ui/Reveal";
 import { PageIntro } from "@/components/PageIntro";
 import { Button } from "@/components/ui/Button";
+import { bookingLink } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Insights",
@@ -25,7 +26,7 @@ export default function InsightsPage() {
         </Suspense>
         <div className="mt-24 flex flex-col items-start justify-between gap-6 rounded-2xl bg-mist p-8 sm:flex-row sm:items-center sm:p-10">
           <p className="max-w-xl font-display text-2xl font-extrabold tracking-tight text-navy">Building a team in India? Let&apos;s talk about your roles.</p>
-          <Button href="/book-a-demo" size="lg">Book a Demo Call</Button>
+          <Button {...bookingLink} size="lg">Book a Demo Call</Button>
         </div>
       </div>
     </section>
