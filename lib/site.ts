@@ -15,9 +15,9 @@ export const site = {
 
   // ---- PLACEHOLDERS: replace with real details ----
   contact: {
-    email: "", // e.g. "hello@your-domain.com"
-    phone: "", // e.g. "+44 ..."
-    address: "", // registered / office address
+    email: "hiring@hire72.co",
+    phone: "+91-88827-42446",
+    address: "H.IN.KH. NO. 293, Second Floor, Western Marg, Saidulajab, Near Kher Singh Estate, New Delhi 110030",
   },
   // Add social profiles as { label, href } once confirmed. Empty = hidden.
   social: [] as { label: string; href: string }[],

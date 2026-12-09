@@ -46,7 +46,11 @@ export function Footer() {
             </div>
             <div className="flex gap-3">
               <dt className="w-20 shrink-0 text-ink-mute">Phone</dt>
-              <dd className="text-ink-soft">{site.contact.phone || TBC}</dd>
+              <dd className="text-ink-soft">
+                {site.contact.phone ? (
+                  <a href={`tel:${site.contact.phone.replace(/[^+\d]/g, "")}`} className="focus-ring rounded hover:text-brand-700">{site.contact.phone}</a>
+                ) : TBC}
+              </dd>
             </div>
             <div className="flex gap-3">
               <dt className="w-20 shrink-0 text-ink-mute">Office</dt>
